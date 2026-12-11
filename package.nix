@@ -32,24 +32,24 @@
 
 let
   pname = "cursor";
-  version = "3.32.25";
+  version = "3.34.8";
 
   sources = {
     x86_64-linux = fetchurl {
-      url = "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/x64/Cursor-${version}-x86_64.AppImage";
-      hash = "sha256-EQ0SPKksynuZabiErN6XDUeYNVd0r/ddz1dtl0M3SrA=";
+      url = "https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/linux/x64/Cursor-${version}-x86_64.AppImage";
+      hash = "sha256-WaGcZ/6DcXJPlCLOMzCH86TIqYRxcH7dmToC6+JZmKM=";
     };
     aarch64-linux = fetchurl {
-      url = "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/arm64/Cursor-${version}-aarch64.AppImage";
-      hash = "sha256-VRNqMzl43AH+bTAxuDuTU498OZTgkS40KXKLh+uWlJA=";
+      url = "https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/linux/arm64/Cursor-${version}-aarch64.AppImage";
+      hash = "sha256-yhIathSblAAtCs100eZkXpRsqMMqdOa0rnxFvcvwLu0=";
     };
     x86_64-darwin = fetchurl {
-      url = "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/darwin/x64/Cursor-darwin-x64.dmg";
-      hash = "sha256-aJjEgZCHUU34EBuuBRYr+7Y7YYrJWIfZzrDVVnDgaBw=";
+      url = "https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/darwin/x64/Cursor-darwin-x64.dmg";
+      hash = "sha256-Jrpj7hh9oI1fKIZxqh92mFesE9VzVaTVLDKB5JjTzCE=";
     };
     aarch64-darwin = fetchurl {
-      url = "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/darwin/arm64/Cursor-darwin-arm64.dmg";
-      hash = "sha256-YubZESLrkVgX2qv+IPKdapvuxKLHuzrOZukV/i2lPWo=";
+      url = "https://downloads.cursor.com/production/c46d33c724e6701d300a14fedf90b9b3af416377/darwin/arm64/Cursor-darwin-arm64.dmg";
+      hash = "sha256-u3fwKSDk9i3sgJp0XreGNhLYgHGI073JbYCabIagpdY=";
     };
   };
 
